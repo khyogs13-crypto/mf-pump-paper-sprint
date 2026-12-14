@@ -11,8 +11,6 @@
 
 import type { Batch, BotState, OrderInput } from './vendor/makefun-bot.ts';
 
-const SOL = 1_000_000_000n;
-
 // --- entry filters -----------------------------------------------------------
 const MIN_REAL_SOL = 2.0; // real quote reserve; also makes the 1% cap >= 0.02 SOL
 const MAX_REAL_SOL = 60.0; // near graduation the easy multiple is gone
@@ -298,4 +296,3 @@ export const PARAMS = {
   MAX_MOMENTUM, MAX_FROM_LAUNCH, TAKE_PROFIT, TRAIL_ARM, TRAIL_GIVEBACK, STOP_LOSS,
   TIME_STOP_SLOTS, MAX_HOLD_SLOTS,
 };
-void SOL;
